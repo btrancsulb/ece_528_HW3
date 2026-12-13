@@ -1,6 +1,5 @@
 # ECE 528/L Homework 3
 
-Answers for the eUSCI UART and SPI review. The C functions are in `eusci.c`. Register bit positions follow the eUSCI chapter of the MSP432 Technical Reference Manual. Pin functions follow the MSP432P401R datasheet (SLAS826E). SMCLK is 12 MHz.
 
 ## 1. eUSCI_A UART registers
 
